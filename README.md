@@ -16,7 +16,7 @@ radio frequency (RF) fingerprinting, and running these models on an NVIDIA Jetso
 | [harris-corner-detection](https://github.com/awahid1712005-stack/harris-corner-detection) | Harris, Shi–Tomasi and det/trace corner detectors compared under controlled experiments, with precision, recall, F1 and runtime |
 | [ml-coursework](https://github.com/awahid1712005-stack/ml-coursework) | Machine learning from scratch in NumPy (regression, SVM, neural networks) and a TinyML model quantised to int8 with TensorFlow Lite |
 | [signal-processing-matlab](https://github.com/awahid1712005-stack/signal-processing-matlab) | MATLAB labs: FIR and IIR filter design, frequency response, sampling, PCM and second-order control systems |
-| [Driver-Drowsiness](https://github.com/fahadnaseerhs/Driver-Drowsiness) | Team project: real-time driver drowsiness monitor on a Jetson Orin Nano. I worked on face and landmark detection (SG-1) |
+| [Driver-Drowsiness](https://github.com/fahadnaseerhs/Driver-Drowsiness) | Team project: real-time driver drowsiness monitor on a Jetson Orin Nano. I worked on face and landmark detection (SG-1) and on deploying the system on the Jetson Orin Nano |
 
 ### Tools
 
